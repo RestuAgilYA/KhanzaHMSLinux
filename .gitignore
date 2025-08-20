@@ -1,0 +1,5 @@
+*.jar
+*.deb
+*.run
+dist/
+lib/
